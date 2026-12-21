@@ -1,23 +1,58 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Pocket Scorecard</title>
-<style>body{margin:0;background:#f6fbf8;color:#16302a;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}main{max-width:680px;margin:0 auto;padding:40px 20px 60px}h1{font-size:36px;line-height:1.1;margin:14px 0 6px}h2{font-size:19px;margin:28px 0 6px}p,li{margin:0 0 10px}.lead{font-size:20px}a{color:#2f8f6a}img{border-radius:16px}</style></head>
+<title>Pocket Scorecard: the simple scorecard for golf and pitch &amp; putt</title>
+<meta name="description" content="A clean, simple scorecard for golf and pitch & putt on iPhone. One tap per hole. No ads, no account, no subscription.">
+<meta property="og:title" content="Pocket Scorecard">
+<meta property="og:description" content="The clean, simple scorecard for golf and pitch & putt. No ads, no account, no subscription.">
+<meta property="og:image" content="https://kiddletonire.github.io/pocket-scorecard-site/shots/02-play.jpg">
+<link rel="icon" href="icon.png">
+<style>
+:root{--mint:#1f9d74;--ink:#111;--grey:#6b6b70;--bg:#f2f2f7}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:980px;margin:0 auto;padding:40px 20px 60px}
+header{display:flex;gap:16px;align-items:center}header img{border-radius:20px}
+h1{font-size:40px;line-height:1.1;margin:28px 0 10px;letter-spacing:-.02em}h2{font-size:22px;margin:40px 0 10px}
+.lead{font-size:21px;color:#333;max-width:640px;margin:0 0 18px}
+.store{display:inline-block;background:var(--mint);color:#fff;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:14px}
+.trust{color:var(--grey);margin:12px 0 0}
+.shots{display:flex;gap:16px;overflow-x:auto;padding:28px 0 8px;scroll-snap-type:x mandatory}
+.shots img{width:220px;height:auto;border-radius:28px;box-shadow:0 6px 24px rgba(0,0,0,.12);scroll-snap-align:start;flex:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:var(--bg);border-radius:16px;padding:16px 18px}.card b{display:block;margin-bottom:4px}.card p{margin:0;color:#333}
+.price{background:var(--bg);border-radius:16px;padding:18px}
+footer{margin-top:48px;color:var(--grey);font-size:15px}a{color:var(--mint)}
+</style></head>
 <body><main>
-<img src="icon.png" width="88" height="88" alt="Pocket Scorecard icon">
-<h1>Pocket Scorecard</h1>
-<p class="lead">The scorecard for pitch &amp; putt and golf. No account, no ads, pay once.</p>
-<p><a href="app/" style="display:inline-block;background:#1f9d74;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:12px">Try the app (tester preview)</a></p>
-<p style="font-size:15px;color:#5e7a70">On iPhone: open it in Safari, tap Share, then <b>Add to Home Screen</b>. On Android: Chrome menu, then <b>Install app</b>. Your scores are saved on your own phone only.</p>
-<ul>
-<li>One tap per hole: score, putts, tee shot, penalties</li>
-<li>Pitch &amp; putt and golf, 18 or 9 holes</li>
-<li>Add your course from a photo of its scorecard</li>
-<li>"Tip me" when the round goes sideways</li>
-<li>Range plans built from your own rounds</li>
-<li>Works offline; your data never leaves your phone</li>
-</ul>
+<header><img src="icon.png" width="64" height="64" alt=""><b style="font-size:20px">Pocket Scorecard</b></header>
+<h1>The clean, simple scorecard for golf and pitch &amp; putt.</h1>
+<p class="lead">Par is filled in. Tap −1, Par or +1 and the card fills in like a real one, birdies circled and bogeys boxed.</p>
+<a class="store" id="store" href="#">Coming soon to the App Store for iPhone</a>
+<p class="trust">No ads. No account. No tracking. Works offline.</p>
+
+<div class="shots">
+<img src="shots/02-play.jpg" alt="Playing a hole: the scorecard grid fills in as you tap">
+<img src="shots/01-home.jpg" alt="Home screen with your course and playing partners">
+<img src="shots/04-history.jpg" alt="History with your trends and hardest holes">
+<img src="shots/05-range.jpg" alt="A range plan built from your own rounds">
+</div>
+
+<h2>What it does</h2>
+<div class="grid">
+<div class="card"><b>One tap per hole</b><p>Score, putts, tee shot and penalties, with your score to par always on screen.</p></div>
+<div class="card"><b>Pitch &amp; putt, properly</b><p>Play 18 or 9, start on 10, with or without a saved course.</p></div>
+<div class="card"><b>Your course from a photo</b><p>Photograph the scorecard and copy the pars, yards and stroke index.</p></div>
+<div class="card"><b>Partners and Stableford</b><p>Up to three mates on their own cards, with handicap strokes and points worked out.</p></div>
+<div class="card"><b>Range plans</b><p>A practice session in sets of 10 balls, built from where your rounds leak shots.</p></div>
+<div class="card"><b>Your data stays yours</b><p>Everything is saved on your phone. Export a CSV or a backup whenever you like.</p></div>
+</div>
+
+<h2>Price</h2>
+<div class="price">Free for scoring, history and two courses. <b>Pro is €3.99 once</b> for partners, Stableford, stats over time, range plans, image sharing and unlimited courses. No subscription, ever.</div>
+
 <h2>Support</h2>
 <p>Something not working, or an idea? Email <a href="mailto:pocketscorecardapp@gmail.com">pocketscorecardapp@gmail.com</a> and include your phone model.</p>
-<p><b>Moving to a new phone:</b> in the app, go to Data → Share backup, save it, then use Restore on the new phone.</p>
-<p><a href="privacy.html">Privacy policy</a></p>
+<p><b>Moving to a new phone:</b> in the app, go to Settings → Share backup and save the file. On the new phone, use Settings → Restore a backup. If you bought Pro, tap Settings → Restore purchase on the new phone, signed in with the same Apple ID.</p>
+<p><b>Refunds</b> are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+
+<footer>© 2026 Pocket Scorecard · <a href="privacy.html">Privacy policy</a></footer>
 </main></body></html>
